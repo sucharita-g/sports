@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" />
+    <title>Registration Form</title>
+  </head>
+  <body>
+    <h1>Sports Camp Registration Form</h1>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+      <label for="email">E-Mail:</label>
+      <input type="email" id="email" name="email" required />
+      <label>Gender:</label>
+      <div class="gender-group">
+        <input type="radio" id="male" name="gender" value="Male" required />
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female" required />
+        <label for="female">Female</label>
+      </div>
+
+      <label for="phone number">Phone Number:</label>
+      <input
+        type="tel"
+        id="phone number"
+        name="phone number"
+        pattern="[0-9]{10}"
+        maxlength="10"
+        required
+      />
+      <label for="department">Department:</label>
+      <select id="department" name="department" required>
+        <option value="" disabled selected>Select Department</option>
+        <option value="cse">Computer Science</option>
+        <option value="it">Information Technology</option>
+        <option value="ece">Electronics & Communication</option>
+        <option value="eee">Electrical & Electronics</option>
+        <option value="mech">Mechanical</option>
+        <option value="civil">Civil</option>
+      </select>
+
+      <label for="course-year">Course Year:</label>
+      <select id="course-year" name="course_year" required>
+        <option value="" disabled selected>Select Course Year</option>
+        <option value="I">I Year</option>
+        <option value="II">II Year</option>
+        <option value="III">III Year</option>
+        <option value="IV">IV Year</option>
+      </select>
+
+      <!-- Street Address -->
+      <label for="street">Street Address:</label>
+      <input type="text" id="street" name="street" required />
+
+      <!-- City and State (same row if you want later with CSS) -->
+      <label for="city">City:</label>
+      <input type="text" id="city" name="city" required />
+
+      <label for="state">State:</label>
+      <input type="text" id="state" name="state" required />
+
+      <!-- Postal / Pincode -->
+      <label for="pincode">Postal / Pincode:</label>
+      <input type="text" id="pincode" name="pincode" required />
+
+      <!-- Country Dropdown -->
+      <label for="country">Country:</label>
+      <select id="country" name="country" required>
+        <option value="" disabled selected>Select Country</option>
+        <option value="india">India</option>
+        <option value="usa">United States</option>
+        <option value="uk">United Kingdom</option>
+        <option value="canada">Canada</option>
+        <option value="australia">Australia</option>
+      </select>
+
+      <label>Event (Select at least 3):</label>
+
+      <div class="checkbox-group">
+        <label>
+          <input type="checkbox" name="event[]" value="athletics" />
+          Athletics
+        </label>
+
+        <label>
+          <input type="checkbox" name="event[]" value="football" />
+          Football
+        </label>
+
+        <label>
+          <input type="checkbox" name="event[]" value="cricket" />
+          Cricket
+        </label>
+
+        <label>
+          <input type="checkbox" name="event[]" value="basketball" />
+          Basketball
+        </label>
+
+        <label>
+          <input type="checkbox" name="event[]" value="volleyball" />
+          Volleyball
+        </label>
+
+        <label>
+          <input type="checkbox" name="event[]" value="badminton" />
+          Badminton
+        </label>
+
+        <label>
+          <input type="checkbox" name="event[]" value="kabaddi" />
+          Kabaddi
+        </label>
+      </div>
+
+      <div class="form-actions">
+        <input type="submit" value="Submit" />
+        <input type="reset" value="Reset" />
+      </div>
+    </form>
+  </body>
+</html>
